@@ -111,16 +111,34 @@
 
   /* 日期侧栏 */
   nav {
-    width: 216px; flex-shrink: 0;
+    width: 232px; flex-shrink: 0;
     position: sticky; top: 86px;
     max-height: calc(100vh - 110px);
-    overflow-y: auto;
+    overflow: hidden;
+    display: flex; flex-direction: column;
     background: var(--panel);
     border: 1px solid var(--border);
     border-radius: 14px;
     box-shadow: var(--shadow);
     padding: 10px;
   }
+  /* 本日目录（标题跳转） */
+  nav .toc {
+    flex: 1; min-height: 40px; overflow-y: auto;
+    border-top: 1px solid var(--border);
+    margin-top: 8px; padding-top: 4px;
+  }
+  nav .toc a {
+    display: block;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    text-decoration: none; color: inherit; cursor: pointer;
+    border-radius: 7px;
+    transition: background 0.12s ease, color 0.12s ease;
+  }
+  nav .toc a.toc-l1 { font-size: 12.5px; font-weight: 600; color: var(--fg); padding: 7px 8px 3px; }
+  nav .toc a.toc-l2 { font-size: 12px; color: var(--dim); padding: 2.5px 8px 2.5px 18px; }
+  nav .toc a:hover { background: var(--panel-hover); color: var(--accent); }
+  article li, article h2, article h3, .focus-card { scroll-margin-top: 80px; }
   nav .nav-title {
     font-size: 12px; font-weight: 600; color: var(--dim);
     letter-spacing: 0.08em; padding: 6px 10px 8px;
@@ -249,6 +267,7 @@
     nav .day.active { border-color: var(--accent); }
     nav .day .w { display: none; }
     nav .day .count { margin-left: 4px; border: none; background: transparent; padding: 0; }
+    nav .toc { display: none; }
     article { padding: 22px 18px 28px; }
     #search { width: 180px; }
   }
@@ -327,6 +346,10 @@ async function boot() {
   navTitle.textContent = '近一周';
   $days.appendChild(navTitle);
   renderDays();
+  const toc = document.createElement('div');
+  toc.className = 'toc';
+  toc.id = 'toc';
+  $days.appendChild(toc);
   load(days[0].date);
 }
 
@@ -382,6 +405,42 @@ function decorate() {
     }
   }
   $content.querySelectorAll('a').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+  buildToc();
+}
+
+/* 左栏「本日目录」：重点关注（含事件簇）+ 各来源分节 + 全部文章标题，点击滚动跳转 */
+function buildToc() {
+  const toc = document.getElementById('toc');
+  if (!toc) return;
+  toc.innerHTML = '<div class="nav-title">本日目录</div>';
+  let seq = 0;
+  const addItem = (text, target, cls) => {
+    if (!target.id) target.id = 'toc-anchor-' + (seq++);
+    const a = document.createElement('a');
+    a.className = cls;
+    a.textContent = text;
+    a.title = text;
+    a.onclick = () => target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    toc.appendChild(a);
+  };
+  const card = $content.querySelector('.focus-card');
+  if (card) {
+    const n = (card.querySelector('.focus-count') || {}).textContent || '';
+    addItem('🔥 重点关注 ' + n, card, 'toc-l1');
+    card.querySelectorAll('h3').forEach(h => addItem(h.textContent, h, 'toc-l2'));
+  }
+  $content.querySelectorAll('h2.source-head').forEach(h2 => {
+    const name = (h2.querySelector('.src-name') || {}).textContent || h2.textContent;
+    const cnt = (h2.querySelector('.src-count') || {}).textContent || '';
+    addItem(name + (cnt ? '（' + cnt + '）' : ''), h2, 'toc-l1');
+    let el = h2.nextElementSibling;
+    while (el && el.tagName !== 'H2') {
+      if (el.tagName === 'UL') {
+        el.querySelectorAll('li').forEach(li => addItem(li.textContent.trim(), li, 'toc-l2'));
+      }
+      el = el.nextElementSibling;
+    }
+  });
 }
 
 function render() {

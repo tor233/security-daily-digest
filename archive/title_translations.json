@@ -63,5 +63,6 @@
  "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM) ｜ 经身份认证的远程代码执行（中危）",
  "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM) ｜ 经身份认证的远程代码执行（中危）",
  "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM) ｜ SAML 登录会话固定漏洞（中危）",
- "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)": "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM) ｜ 部署日志敏感信息泄露（中危）"
+ "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)": "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM) ｜ 部署日志敏感信息泄露（中危）",
+ "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access ｜ 黑客利用思科安全邮件网关漏洞，可获得完全 Root 权限"
 }

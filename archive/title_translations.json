@@ -71,5 +71,12 @@
  "Cisco warns of new Secure Email Gateway zero-day exploited in attacks": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks ｜ 思科警告 Secure Email Gateway 新 0day 漏洞已在攻击中被利用",
  "Critical NemesIIS Microsoft flaw now widely exploited in attacks": "Critical NemesIIS Microsoft flaw now widely exploited in attacks ｜ 微软 NemesIIS 严重漏洞现已在攻击中被广泛利用",
  "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability ｜ F5 警告两个漏洞已遭在野利用，含严重 BIG-IP 远程代码执行漏洞",
- "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs": "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs ｜ HP Wolf for AI 可隔离恶意 AI 智能体并暴露 PC 上的影子 AI"
+ "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs": "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs ｜ HP Wolf for AI 可隔离恶意 AI 智能体并暴露 PC 上的影子 AI",
+ "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says ｜ 美联社消息人士称：AI 攻击波及至少 17 个州的失业救济系统，7 个州门户被迫下线",
+ "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530) ｜ 攻击者利用思科 Secure Email Gateway 可获 root 权限的漏洞（CVE-2026-131530）",
+ "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748) ｜ 攻击者通过 NemesIIS 攻击 IIS 服务器，窃取打补丁后仍然有效的密钥（CVE-2026-142748）",
+ "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix ｜ ChatGPT 网页版与 Codex 发生故障，OpenAI 正在滚动推送修复",
+ "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities ｜ F5 修复已遭在野利用的 BIG-IP APM 与 AI 安全漏洞",
+ "Fortinet Warns of Exploited FortiManager Vulnerability": "Fortinet Warns of Exploited FortiManager Vulnerability ｜ Fortinet 警告 FortiManager 漏洞已遭在野利用",
+ "Xage Security Raises $65 Million to Expand Zero Trust Platform": "Xage Security Raises $65 Million to Expand Zero Trust Platform ｜ Xage Security 融资 6500 万美元以扩展零信任平台"
 }

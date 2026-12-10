@@ -802,3 +802,14 @@ https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-g
 https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/
 https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/
 https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/
+https://mp.weixin.qq.com/s/gXATulpr0-GDmFmLUv3xnw
+https://mp.weixin.qq.com/s/Ybvm0DS2IjZXhsAyTiEWWw
+https://mp.weixin.qq.com/s/RkHHuNjDhsx2Om6EaLAjUw
+https://mp.weixin.qq.com/s/oGfXF_usAiZd8_Yh_9bbvA
+https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/
+https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/
+https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/
+https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/
+https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/
+https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/
+https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/

@@ -741,3 +741,8 @@ https://security.paloaltonetworks.com/CVE-2026-0343
 https://security.paloaltonetworks.com/CVE-2026-0340
 https://security.paloaltonetworks.com/CVE-2026-0332
 https://security.paloaltonetworks.com/CVE-2026-0338
+https://mp.weixin.qq.com/s/81ePhfJfb89cF4hve-1mSw
+https://mp.weixin.qq.com/s/3Gn49T-UcRbvD-APBQJ7vg
+https://mp.weixin.qq.com/s/_FDuRKKVqlyOy67f1nNKmg
+https://mp.weixin.qq.com/s/BiixJPjH_jYUgamoWwWPLw
+https://mp.weixin.qq.com/s/2btG66mXiBkPf264wGu_UA

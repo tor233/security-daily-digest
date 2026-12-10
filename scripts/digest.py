@@ -390,6 +390,11 @@ def main():
             lines.append("")
             lines += [f"- [{t}]({u})" for t, u in mem]
             lines.append("")
+        # 单篇与最后一个簇之间必须有子标题分隔，否则 Markdown 会把两段列表
+        # 合并成一个 ul，单篇在页面上看起来像该簇的延续（编号续排）
+        if hot_singles and clusters:
+            lines.append(f"### 其他单篇（{len(hot_singles)} 篇）")
+            lines.append("")
         lines += [f"- [{t}]({u})" for t, u in hot_singles]
         lines.append("")
         for g in GROUPS:

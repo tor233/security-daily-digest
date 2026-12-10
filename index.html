@@ -107,37 +107,42 @@
   #theme-toggle:hover { border-color: var(--accent); }
 
   /* ===== 主体布局 ===== */
-  main { display: flex; align-items: flex-start; max-width: 1200px; margin: 0 auto; padding: 24px; gap: 24px; }
+  main { display: flex; align-items: flex-start; max-width: 1360px; margin: 0 auto; padding: 24px; gap: 20px; }
 
   /* 日期侧栏 */
   nav {
-    width: 232px; flex-shrink: 0;
+    width: 200px; flex-shrink: 0;
     position: sticky; top: 86px;
     max-height: calc(100vh - 110px);
-    overflow: hidden;
-    display: flex; flex-direction: column;
+    overflow-y: auto;
     background: var(--panel);
     border: 1px solid var(--border);
     border-radius: 14px;
     box-shadow: var(--shadow);
     padding: 10px;
   }
-  /* 本日目录（标题跳转） */
-  nav .toc {
-    flex: 1; min-height: 40px; overflow-y: auto;
-    border-top: 1px solid var(--border);
-    margin-top: 8px; padding-top: 4px;
+  /* 本日目录（独立一栏，标题跳转） */
+  aside#toc {
+    width: 300px; flex-shrink: 0;
+    position: sticky; top: 86px;
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 10px;
   }
-  nav .toc a {
+  aside#toc a {
     display: block;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     text-decoration: none; color: inherit; cursor: pointer;
     border-radius: 7px;
     transition: background 0.12s ease, color 0.12s ease;
   }
-  nav .toc a.toc-l1 { font-size: 12.5px; font-weight: 600; color: var(--fg); padding: 7px 8px 3px; }
-  nav .toc a.toc-l2 { font-size: 12px; color: var(--dim); padding: 2.5px 8px 2.5px 18px; }
-  nav .toc a:hover { background: var(--panel-hover); color: var(--accent); }
+  aside#toc a.toc-l1 { font-size: 12.5px; font-weight: 600; color: var(--fg); padding: 7px 8px 3px; }
+  aside#toc a.toc-l2 { font-size: 12px; color: var(--dim); padding: 2.5px 8px 2.5px 18px; }
+  aside#toc a:hover { background: var(--panel-hover); color: var(--accent); }
   article li, article h2, article h3, .focus-card { scroll-margin-top: 80px; }
   nav .nav-title {
     font-size: 12px; font-weight: 600; color: var(--dim);
@@ -267,7 +272,7 @@
     nav .day.active { border-color: var(--accent); }
     nav .day .w { display: none; }
     nav .day .count { margin-left: 4px; border: none; background: transparent; padding: 0; }
-    nav .toc { display: none; }
+    aside#toc { display: none; }
     article { padding: 22px 18px 28px; }
     #search { width: 180px; }
   }
@@ -292,6 +297,7 @@
 </header>
 <main>
   <nav id="days"></nav>
+  <aside id="toc" style="display:none"></aside>
   <article id="content" class="empty">正在加载…</article>
 </main>
 <footer>数据来自 <a href="https://github.com/wy876/SecAlerts" target="_blank" rel="noopener">SecAlerts</a> · 由 Automation 每日自动更新 · 仅展示近一周，<a href="https://github.com/tor233/security-daily-digest/tree/main/archive" target="_blank" rel="noopener">更早归档见 GitHub 仓库</a></footer>
@@ -346,10 +352,6 @@ async function boot() {
   navTitle.textContent = '近一周';
   $days.appendChild(navTitle);
   renderDays();
-  const toc = document.createElement('div');
-  toc.className = 'toc';
-  toc.id = 'toc';
-  $days.appendChild(toc);
   load(days[0].date);
 }
 
@@ -412,6 +414,7 @@ function decorate() {
 function buildToc() {
   const toc = document.getElementById('toc');
   if (!toc) return;
+  toc.style.display = '';
   toc.innerHTML = '<div class="nav-title">本日目录</div>';
   let seq = 0;
   const addItem = (text, target, cls) => {

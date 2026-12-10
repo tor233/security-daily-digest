@@ -410,12 +410,14 @@ function decorate() {
   buildToc();
 }
 
-/* 左栏「本日目录」：重点关注（含事件簇）+ 各来源分节 + 全部文章标题，点击滚动跳转 */
+/* 中栏「本日目录」：只列重点关注及其事件簇子标题，点击滚动跳转 */
 function buildToc() {
   const toc = document.getElementById('toc');
   if (!toc) return;
-  toc.style.display = '';
   toc.innerHTML = '<div class="nav-title">本日目录</div>';
+  const card = $content.querySelector('.focus-card');
+  if (!card) { toc.style.display = 'none'; return; }
+  toc.style.display = '';
   let seq = 0;
   const addItem = (text, target, cls) => {
     if (!target.id) target.id = 'toc-anchor-' + (seq++);
@@ -426,24 +428,9 @@ function buildToc() {
     a.onclick = () => target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     toc.appendChild(a);
   };
-  const card = $content.querySelector('.focus-card');
-  if (card) {
-    const n = (card.querySelector('.focus-count') || {}).textContent || '';
-    addItem('🔥 重点关注 ' + n, card, 'toc-l1');
-    card.querySelectorAll('h3').forEach(h => addItem(h.textContent, h, 'toc-l2'));
-  }
-  $content.querySelectorAll('h2.source-head').forEach(h2 => {
-    const name = (h2.querySelector('.src-name') || {}).textContent || h2.textContent;
-    const cnt = (h2.querySelector('.src-count') || {}).textContent || '';
-    addItem(name + (cnt ? '（' + cnt + '）' : ''), h2, 'toc-l1');
-    let el = h2.nextElementSibling;
-    while (el && el.tagName !== 'H2') {
-      if (el.tagName === 'UL') {
-        el.querySelectorAll('li').forEach(li => addItem(li.textContent.trim(), li, 'toc-l2'));
-      }
-      el = el.nextElementSibling;
-    }
-  });
+  const n = (card.querySelector('.focus-count') || {}).textContent || '';
+  addItem('🔥 重点关注 ' + n, card, 'toc-l1');
+  card.querySelectorAll('h3').forEach(h => addItem(h.textContent, h, 'toc-l2'));
 }
 
 function render() {

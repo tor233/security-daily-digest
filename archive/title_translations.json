@@ -78,5 +78,17 @@
  "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix ｜ ChatGPT 网页版与 Codex 发生故障，OpenAI 正在滚动推送修复",
  "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities ｜ F5 修复已遭在野利用的 BIG-IP APM 与 AI 安全漏洞",
  "Fortinet Warns of Exploited FortiManager Vulnerability": "Fortinet Warns of Exploited FortiManager Vulnerability ｜ Fortinet 警告 FortiManager 漏洞已遭在野利用",
- "Xage Security Raises $65 Million to Expand Zero Trust Platform": "Xage Security Raises $65 Million to Expand Zero Trust Platform ｜ Xage Security 融资 6500 万美元以扩展零信任平台"
+ "Xage Security Raises $65 Million to Expand Zero Trust Platform": "Xage Security Raises $65 Million to Expand Zero Trust Platform ｜ Xage Security 融资 6500 万美元以扩展零信任平台",
+ "BitGo brings digital asset security expertise to code reviews and penetration testing": "BitGo brings digital asset security expertise to code reviews and penetration testing ｜ BitGo 将数字资产安全专业能力引入代码审计与渗透测试",
+ "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts ｜ ASP.NET NemesIIS 严重漏洞遭大规模利用，超 2200 台主机受影响",
+ "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation ｜ Fortinet 严重漏洞允许未授权代码执行，正遭在野积极利用",
+ "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748) ｜ 微软 IIS ASP.NET 严重远程代码执行漏洞（CVE-2026-142748）",
+ "Exploitation of NemesIIS .NET Framework Flaw Surges": "Exploitation of NemesIIS .NET Framework Flaw Surges ｜ NemesIIS .NET Framework 漏洞利用活动激增",
+ "Fortinet warns of critical FortiManager flaw exploited in attacks": "Fortinet warns of critical FortiManager flaw exploited in attacks ｜ Fortinet 警告 FortiManager 严重漏洞已遭攻击利用",
+ "Microsoft releases emergency patch for new IIS zero-day exploited in attacks": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks ｜ 微软发布紧急补丁修复已遭在野利用的 IIS 新 0day",
+ "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th) ｜ NemesIIS 动态更新：蜜罐目前观测到什么（CVE-2026-142748）（12 月 10 日周四）",
+ "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls ｜ Palo Alto Networks 警告已遭利用的 PAN-OS SAML 漏洞可致防火墙中断",
+ "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws ｜ 月下载量 2.38 亿的 Python 库存在未修复的代码执行漏洞",
+ "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people ｜ ShinyHunters 入侵 FBI 事件暴露至少 10 万人敏感数据",
+ "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories ｜ ThreatsDay：NVIDIA 零点击 RCE、Linux 后门卷土重来、可致杀毒软件失效的驱动，外加 18 条资讯"
 }

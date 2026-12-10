@@ -18,6 +18,7 @@
 """
 import json
 import re
+import subprocess
 import sys
 import html
 import urllib.request
@@ -107,6 +108,18 @@ def fetch(url, timeout=30):
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status, r.read()
     except Exception as e:
+        # 个别站点（SecurityWeek 等）按 TLS 指纹反爬，urllib 易 403 且时好时坏，
+        # 回退 curl（同 UA）兜底，保证源头不丢
+        try:
+            cp = subprocess.run(
+                ["curl", "-sS", "-A", UA, "--max-time", str(timeout),
+                 "-w", "\n%{http_code}", url],
+                capture_output=True, timeout=timeout + 10)
+            if cp.returncode == 0 and cp.stdout:
+                body, _, code = cp.stdout.rpartition(b"\n")
+                return (int(code) if code.isdigit() else None), body
+        except Exception:
+            pass
         return None, str(e).encode()
 
 

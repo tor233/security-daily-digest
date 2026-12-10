@@ -64,5 +64,12 @@
  "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM) ｜ 经身份认证的远程代码执行（中危）",
  "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM) ｜ SAML 登录会话固定漏洞（中危）",
  "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)": "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM) ｜ 部署日志敏感信息泄露（中危）",
- "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access ｜ 黑客利用思科安全邮件网关漏洞，可获得完全 Root 权限"
+ "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access ｜ 黑客利用思科安全邮件网关漏洞，可获得完全 Root 权限",
+ "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups ｜ Apache 修复严重 HTTP/2 漏洞，启用反向 DNS 查询的服务器或遭远程代码执行",
+ "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw ｜ CVSS 10.0 分 RCE 漏洞补丁发布仅一天，攻击者即开始瞄准 Ivanti ITSM",
+ "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability ｜ 思科警告又一 Secure Email Gateway 漏洞已遭在野利用",
+ "Cisco warns of new Secure Email Gateway zero-day exploited in attacks": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks ｜ 思科警告 Secure Email Gateway 新 0day 漏洞已在攻击中被利用",
+ "Critical NemesIIS Microsoft flaw now widely exploited in attacks": "Critical NemesIIS Microsoft flaw now widely exploited in attacks ｜ 微软 NemesIIS 严重漏洞现已在攻击中被广泛利用",
+ "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability ｜ F5 警告两个漏洞已遭在野利用，含严重 BIG-IP 远程代码执行漏洞",
+ "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs": "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs ｜ HP Wolf for AI 可隔离恶意 AI 智能体并暴露 PC 上的影子 AI"
 }

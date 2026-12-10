@@ -1,0 +1,19 @@
+{
+  "comment": "新增 RSS 源配置（2026-12-10 用户批准接入 14 个）。group 决定当天文件中的分节；filter=true 表示走关键词过滤；days 为发布时间窗口（按 pubDate，无日期则保留）。原始 4 源（ChainReactors/BruceFeIix/Doonsec/MRXN）逻辑固定在 scripts/digest.py 中，不在此配置。",
+  "rss_sources": [
+    { "name": "The Hacker News", "group": "国际安全媒体", "url": "https://feeds.feedburner.com/TheHackersNews", "filter": true, "days": 7, "enabled": true },
+    { "name": "BleepingComputer", "group": "国际安全媒体", "url": "https://www.bleepingcomputer.com/feed/", "filter": true, "days": 7, "enabled": true },
+    { "name": "Dark Reading", "group": "国际安全媒体", "url": "https://www.darkreading.com/rss.xml", "filter": true, "days": 7, "enabled": true },
+    { "name": "SecurityWeek", "group": "国际安全媒体", "url": "https://www.securityweek.com/feed/", "filter": true, "days": 7, "enabled": true },
+    { "name": "Help Net Security", "group": "国际安全媒体", "url": "https://www.helpnetsecurity.com/feed/", "filter": true, "days": 7, "enabled": true },
+    { "name": "Cisco Talos", "group": "厂商研究与实验室", "url": "https://blog.talosintelligence.com/rss/", "filter": true, "days": 7, "enabled": true },
+    { "name": "Unit 42", "group": "厂商研究与实验室", "url": "https://unit42.paloaltonetworks.com/feed/", "filter": true, "days": 7, "enabled": true },
+    { "name": "Securelist", "group": "厂商研究与实验室", "url": "https://securelist.com/feed/", "filter": true, "days": 7, "enabled": true },
+    { "name": "The DFIR Report", "group": "厂商研究与实验室", "url": "https://thedfirreport.com/feed/", "filter": true, "days": 7, "enabled": true },
+    { "name": "Project Zero", "group": "厂商研究与实验室", "url": "https://googleprojectzero.blogspot.com/feeds/posts/default", "filter": true, "days": 7, "enabled": true },
+    { "name": "SANS ISC", "group": "厂商研究与实验室", "url": "https://isc.sans.edu/rssfeed.xml", "filter": true, "days": 7, "enabled": true },
+    { "name": "Check Point Research", "group": "厂商公告", "url": "https://research.checkpoint.com/feed/", "filter": true, "days": 7, "enabled": true },
+    { "name": "FortiGuard Labs", "group": "厂商公告", "url": "https://www.fortiguard.com/rss/ir.xml", "filter": true, "days": 7, "enabled": true },
+    { "name": "Palo Alto PSIRT", "group": "厂商公告", "url": "https://security.paloaltonetworks.com/rss.xml", "filter": true, "days": 7, "enabled": true }
+  ]
+}

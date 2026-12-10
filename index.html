@@ -222,6 +222,14 @@
   article blockquote { border-left: 3px solid var(--border); padding-left: 12px; color: var(--dim); margin: 10px 0; }
   article code { background: var(--bg); border: 1px solid var(--border); padding: 1px 6px; border-radius: 5px; font-size: 13px; }
 
+  /* 重点关注子标题（同事件聚类） */
+  .focus-card h3 {
+    font-size: 14px; font-weight: 700;
+    color: var(--accent-strong);
+    margin: 14px 0 2px;
+  }
+  .focus-card h3:first-of-type { margin-top: 8px; }
+
   .empty { color: var(--dim); padding: 72px 0; text-align: center; line-height: 2; }
   .result-info { font-size: 13px; color: var(--accent); margin: 0 0 14px; font-weight: 600; }
   mark { background: var(--mark-bg); color: var(--mark-fg); border-radius: 3px; padding: 0 2px; }
@@ -267,7 +275,7 @@
   <nav id="days"></nav>
   <article id="content" class="empty">正在加载…</article>
 </main>
-<footer>数据来自 <a href="https://github.com/wy876/SecAlerts" target="_blank" rel="noopener">SecAlerts</a> · 由 Automation 每日自动更新</footer>
+<footer>数据来自 <a href="https://github.com/wy876/SecAlerts" target="_blank" rel="noopener">SecAlerts</a> · 由 Automation 每日自动更新 · 仅展示近一周，<a href="https://github.com/tor233/security-daily-digest/tree/main/archive" target="_blank" rel="noopener">更早归档见 GitHub 仓库</a></footer>
 <script>
 const $days = document.getElementById('days');
 const $content = document.getElementById('content');
@@ -290,21 +298,33 @@ $toggle.onclick = () => {
 };
 
 const WEEKDAYS = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+/* 只展示近一周（北京时间今天起前 7 天），更早的清单留在 GitHub 仓库归档 */
+const SHOW_DAYS = 7;
+const REPO_ARCHIVE = 'https://github.com/tor233/security-daily-digest/tree/main/archive';
+
+function beijingToday() {
+  return new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
+}
 
 async function boot() {
+  let all = [];
   try {
     const idx = await (await fetch('archive/index.json?_=' + Date.now())).json();
-    days = (idx.days || []).slice().sort((a, b) => b.date.localeCompare(a.date));
-  } catch { days = []; }
+    all = (idx.days || []).slice().sort((a, b) => b.date.localeCompare(a.date));
+  } catch { all = []; }
+  const cutoff = new Date(Date.now() + 8 * 3600e3 - (SHOW_DAYS - 1) * 86400e3).toISOString().slice(0, 10);
+  days = all.filter(d => d.date >= cutoff);
   if (!days.length) {
-    $meta.textContent = '暂无数据';
-    $content.innerHTML = '<div class="empty">暂无数据<br><small>等待 Automation 首次运行后自动提交</small></div>';
+    $meta.textContent = all.length ? '近一周暂无更新' : '暂无数据';
+    $content.innerHTML = all.length
+      ? '<div class="empty">近一周暂无更新<br><small>更早的清单见 <a href="' + REPO_ARCHIVE + '" target="_blank" rel="noopener">GitHub 仓库归档</a></small></div>'
+      : '<div class="empty">暂无数据<br><small>等待 Automation 首次运行后自动提交</small></div>';
     return;
   }
-  $meta.textContent = '共 ' + days.length + ' 天 · 最近更新 ' + days[0].date;
+  $meta.textContent = '近一周 ' + days.length + ' 天 · 最近更新 ' + days[0].date;
   const navTitle = document.createElement('div');
   navTitle.className = 'nav-title';
-  navTitle.textContent = '归档日期';
+  navTitle.textContent = '近一周';
   $days.appendChild(navTitle);
   renderDays();
   load(days[0].date);
@@ -340,13 +360,19 @@ function decorate() {
   for (const h2 of h2s) {
     const text = h2.textContent;
     if (text.includes('重点关注')) {
-      const ul = h2.nextElementSibling;
-      const n = ul && ul.tagName === 'UL' ? ul.children.length : 0;
+      // 收集到下一个 h2 之前的全部节点（含 ### 同事件子标题及其列表）
+      const block = [];
+      let n = 0, el = h2.nextElementSibling;
+      while (el && el.tagName !== 'H2') {
+        if (el.tagName === 'UL') n += el.children.length;
+        block.push(el);
+        el = el.nextElementSibling;
+      }
       const card = document.createElement('div');
       card.className = 'focus-card';
       card.innerHTML = '<div class="focus-title">🔥 重点关注 <span class="focus-count">' + n + ' 篇</span></div>';
       h2.replaceWith(card);
-      if (ul && ul.tagName === 'UL') card.appendChild(ul);
+      block.forEach(x => card.appendChild(x));
     } else {
       const m = text.match(/^来源：(.+?)（(\d+)\s*篇）$/);
       if (m) {

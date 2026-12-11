@@ -93,5 +93,8 @@
  "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories ｜ ThreatsDay：NVIDIA 零点击 RCE、Linux 后门卷土重来、可致杀毒软件失效的驱动，外加 18 条资讯",
  "Exposed ransomware server reveals 238 compromised FortiGate firewalls": "Exposed ransomware server reveals 238 compromised FortiGate firewalls ｜ 暴露的勒索软件服务器揭示 238 台被攻陷的 FortiGate 防火墙",
  "Microsoft Releases Update to Address CVE-2026-105519": "Microsoft Releases Update to Address CVE-2026-105519 ｜ 微软发布更新修复 CVE-2026-105519",
- "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw ｜ 微软发布紧急补丁修复又一遭在野利用的 IIS 远程代码执行漏洞"
+ "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw ｜ 微软发布紧急补丁修复又一遭在野利用的 IIS 远程代码执行漏洞",
+ "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass ｜ Citrix 修复六个严重 NetScaler 漏洞，可导致远程代码执行与身份认证绕过",
+ "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks ｜ F5 警告 BIG-IP APM 与 AI 安全 0day 漏洞已在攻击中被利用",
+ "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw ｜ 微软为又一遭在野利用的 IIS 漏洞发布带外修复"
 }

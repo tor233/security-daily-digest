@@ -842,3 +842,9 @@ https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/
 https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/
 https://securelist.com/tr/cve-2026-142748-nemesiis/122238/
 https://isc.sans.edu/diary/rss/33600
+https://mp.weixin.qq.com/s/eO2XRh6iYyYMAj2PeGPu_w
+https://mp.weixin.qq.com/s/RfE20ld_O3D7dfUgnnW4KQ
+https://mp.weixin.qq.com/s/WB_t1bISeKQ85lifFNEI6g
+https://mp.weixin.qq.com/s/9k78bPleI92rOqrcCvVMSA
+https://mp.weixin.qq.com/s/90tn2UEVLbaZNrAaXLKntQ
+https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/

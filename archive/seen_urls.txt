@@ -853,3 +853,8 @@ https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html
 https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html
 https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/
 https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/
+https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
+https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/
+https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/
+https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/
+https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/

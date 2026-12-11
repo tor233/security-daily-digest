@@ -848,3 +848,4 @@ https://mp.weixin.qq.com/s/WB_t1bISeKQ85lifFNEI6g
 https://mp.weixin.qq.com/s/9k78bPleI92rOqrcCvVMSA
 https://mp.weixin.qq.com/s/90tn2UEVLbaZNrAaXLKntQ
 https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/
+https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/

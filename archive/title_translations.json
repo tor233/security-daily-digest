@@ -108,5 +108,6 @@
  "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban ｜ 其他新闻：网络司令部遭黑客攻击、名人护照信息泄露、中国汽车禁令",
  "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys ｜ NemesIIS 利用激增，攻击者大肆猎取 ASP.NET 密钥",
  "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th) ｜ NemesIIS 利用 Cmd-X 标头执行命令——Infocon 恢复至“绿色”（12 月 11 日周五）",
- "Unpatched critical orjson Python library flaws allow code execution": "Unpatched critical orjson Python library flaws allow code execution ｜ Python orjson 库严重漏洞尚未修补，可导致代码执行"
+ "Unpatched critical orjson Python library flaws allow code execution": "Unpatched critical orjson Python library flaws allow code execution ｜ Python orjson 库严重漏洞尚未修补，可导致代码执行",
+ "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory ｜ 微软披露 ShadowWraith Windows 后门：在内存中编译并运行 C# 代码"
 }

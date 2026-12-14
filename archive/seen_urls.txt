@@ -989,3 +989,6 @@ https://mp.weixin.qq.com/s/4SQo3BbL_bloNsVaK05DRA
 https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
 https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html
 https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/
+https://mp.weixin.qq.com/s/aCuNuVphhDR3evJn3fPj5w
+https://mp.weixin.qq.com/s/7xO1GoexRbaWAwGRkc6cuA
+https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html

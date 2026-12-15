@@ -133,5 +133,12 @@
  "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands ｜ 公民开发者安全：凭证层持续扩张，为何每位开发者都需要安全护栏",
  "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations ｜ 发动机制造商遭供应链攻击，数百家机构受波及",
  "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days ｜ 美国安全公司被指向 Predator 间谍软件厂商提供零日漏洞",
- "Vulnerability Exploited in Chrome Among 347 Fixed by Apple": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple ｜ 苹果修复 347 个漏洞，含一个已在 Chrome 中被利用的漏洞"
+ "Vulnerability Exploited in Chrome Among 347 Fixed by Apple": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple ｜ 苹果修复 347 个漏洞，含一个已在 Chrome 中被利用的漏洞",
+ "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses ｜ 苹果 iOS 27.3 重现 iCloud 专用代理漏洞，真实 IP 地址遭暴露",
+ "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs ｜ Bex 供应链攻击将生产环境密钥泄露至公开的 GitHub Actions 日志",
+ "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097) ｜ 已遭利用：Vite 开发服务器漏洞被用于植入后门、窃取 AI 与云凭据（CVE-2026-140097）",
+ "Hackers breach Redsys payment gateway, 500,000 credit cards exposed": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed ｜ 黑客入侵 Redsys 支付网关，50 万张信用卡信息暴露",
+ "PKWARE offers free data exposure map to guide post-quantum migration": "PKWARE offers free data exposure map to guide post-quantum migration ｜ PKWARE 免费开放数据暴露图谱，指引后量子迁移",
+ "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers ｜ 自我传播的 NemesIIS 蠕虫正瞄准存在漏洞的服务器",
+ "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack ｜ 疑似 AI 智能体利用 Citrix NetScaler 严重漏洞，在六小时攻击中窃取配置"
 }

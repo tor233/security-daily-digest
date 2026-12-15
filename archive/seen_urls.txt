@@ -1008,3 +1008,8 @@ https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploit
 https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/
 https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/
 https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/
+https://thehackernews.com/2026/12/citizen-developer-security-why-every.html
+https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/
+https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/
+https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/
+https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/

@@ -999,3 +999,4 @@ https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin
 https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/
 https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/
 https://fortiguard.fortinet.com/psirt/FG-IR-26-297
+https://mp.weixin.qq.com/s/UIqSd6exYFf0AqwuOrXGyw

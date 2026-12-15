@@ -1003,3 +1003,8 @@ https://mp.weixin.qq.com/s/UIqSd6exYFf0AqwuOrXGyw
 https://mp.weixin.qq.com/s/PD1xCAMfluVbFqgZ4tmTPA
 https://mp.weixin.qq.com/s/4MX0uOlstgE3FbYjet7Tiw
 https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/
+https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
+https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/
+https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/
+https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/

@@ -147,5 +147,11 @@
  "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day ｜ CISA 敦促立即修复已被作为 0day 利用的 OnlyOffice 漏洞",
  "CISA: Ransomware gangs now exploiting VMware auth bypass flaw": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw ｜ CISA：勒索软件团伙已开始利用 VMware 身份认证绕过漏洞",
  "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack ｜ VMware vCenter 严重漏洞在 AI 辅助攻击中遭利用",
- "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution ｜ Pickle 攻击：威胁行为者如何利用 AI 模型与 PyInstaller 实现隐蔽代码执行"
+ "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution ｜ Pickle 攻击：威胁行为者如何利用 AI 模型与 PyInstaller 实现隐蔽代码执行",
+ "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images ｜ GitLab 修复严重 ExifTool 漏洞，特制图片可触发代码执行",
+ "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts ｜ 黑客利用 CVSS 10.0 满分 SAP NetWeaver 漏洞攻击特权账户",
+ "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks ｜ SAP NetWeaver 最高危漏洞已在攻击中遭利用",
+ "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers ｜ NemesIIS 击中 Trend Micro；自我传播蠕虫正在猎捕存在漏洞的 IIS 服务器",
+ "Trend Micro Hacked via NemesIIS Vulnerability": "Trend Micro Hacked via NemesIIS Vulnerability ｜ Trend Micro 因 NemesIIS 漏洞遭黑客入侵",
+ "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks ｜ 又有两个 Acronis Backup 插件漏洞在定向攻击中遭利用"
 }

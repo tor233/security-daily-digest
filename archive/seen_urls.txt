@@ -1088,3 +1088,16 @@ https://mp.weixin.qq.com/s/AqSu8hlpuaEBK3bk9Q0H0A
 https://mp.weixin.qq.com/s/weJPaSLEHFP2BdQqlwDNrg
 https://mp.weixin.qq.com/s/B1olJ2lqsvG80VfrUUcmqw
 https://mp.weixin.qq.com/s/xL0bdr4ap1yYp9lIvPa50A
+https://mp.weixin.qq.com/s/AM0i8qr8tdRXL_bVr0c30A
+https://mp.weixin.qq.com/s/JRmxGOU-YTdoKY0oIt7Hzw
+https://mp.weixin.qq.com/s/bOGW4jBGW3SRF-y-tIH9ZQ
+https://mp.weixin.qq.com/s/0jDzbRTJX-7jN_MXISG68w
+https://mp.weixin.qq.com/s/UdrZ2081lp7jKA6dIi04ig
+https://mp.weixin.qq.com/s/vCE_it75Yv1lLFDtLVWcuQ
+https://mp.weixin.qq.com/s/R0kGpKXy1KMfnpglaUl5Pg
+https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html
+https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
+https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/
+https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/
+https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/
+https://securelist.com/python-pickle-exploitation/122317/

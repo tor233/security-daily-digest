@@ -153,5 +153,19 @@
  "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks ｜ SAP NetWeaver 最高危漏洞已在攻击中遭利用",
  "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers ｜ NemesIIS 击中 Trend Micro；自我传播蠕虫正在猎捕存在漏洞的 IIS 服务器",
  "Trend Micro Hacked via NemesIIS Vulnerability": "Trend Micro Hacked via NemesIIS Vulnerability ｜ Trend Micro 因 NemesIIS 漏洞遭黑客入侵",
- "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks ｜ 又有两个 Acronis Backup 插件漏洞在定向攻击中遭利用"
+ "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks ｜ 又有两个 Acronis Backup 插件漏洞在定向攻击中遭利用",
+ "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383) ｜ 攻击者利用 FortiWeb 漏洞窃取配置并侵入内部应用（CVE-2026-142383）",
+ "Broadcom expands TrueSource Data Services with risk-based vulnerability management": "Broadcom expands TrueSource Data Services with risk-based vulnerability management ｜ Broadcom 扩展 TrueSource 数据服务，新增基于风险的漏洞管理能力",
+ "CISA warns of critical VMware vCenter Server flaw exploited in attacks": "CISA warns of critical VMware vCenter Server flaw exploited in attacks ｜ CISA 警告 VMware vCenter Server 严重漏洞已在攻击中遭利用",
+ "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls ｜ Cisco 披露 ASA 与 FTD 防火墙中 CVSS 10.0 满分 VPN 远程代码执行漏洞，已遭积极利用",
+ "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks ｜ Cisco 警告 ASA 与 FTD 防火墙最高严重级别漏洞已在攻击中遭利用",
+ "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017) ｜ 已遭利用的 SAP NetWeaver SAML 漏洞可让攻击者获取超级用户权限（CVE-2026-120017）",
+ "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself ｜ 德国利用 Keenadu 后门本身向受感染的 Android 设备推送安全警报",
+ "Hackers exploit critical FortiWeb flaw to create rogue admin accounts": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts ｜ 黑客利用 FortiWeb 严重漏洞创建非法管理员账户",
+ "Hostelworld data breach exposes guest bookings, contact details": "Hostelworld data breach exposes guest bookings, contact details ｜ Hostelworld 数据泄露事件暴露住客预订信息与联系方式",
+ "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions ｜ 新型 Linux “Dirty Wrap” 漏洞利用可让非特权用户在各大主流发行版上获取 root 权限",
+ "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection ｜ 新型 Pendlock Rust 后门仅在攻击者认可的电脑上运行以规避检测",
+ "Oracle Patches 797 Vulnerabilities With December 2026 CSPU": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU ｜ Oracle 发布 2026 年 12 月 CSPU，修复 797 个漏洞",
+ "Recently Patched FortiWeb Vulnerability Comes Under Attack": "Recently Patched FortiWeb Vulnerability Comes Under Attack ｜ 刚修复不久的 FortiWeb 漏洞已遭攻击利用",
+ "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure ｜ 真正的挑战并非截止日期，而是清楚自身的风险敞口"
 }

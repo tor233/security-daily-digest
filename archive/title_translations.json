@@ -182,5 +182,16 @@
  "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524) ｜ 思科防火墙最高危 RCE 漏洞正遭活跃攻击（CVE-2026-131524）",
  "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability ｜ 微软警告 IIS2Bleed 漏洞已出现在野利用",
  "Microsoft: Windows IIS2Bleed flaw now exploited in attacks": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks ｜ 微软：Windows IIS2Bleed 漏洞现已遭攻击利用",
- "US Justice Department Reportedly Hacked via NemesIIS Vulnerability": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability ｜ 据报道美国司法部因 NemesIIS 漏洞遭入侵"
+ "US Justice Department Reportedly Hacked via NemesIIS Vulnerability": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability ｜ 据报道美国司法部因 NemesIIS 漏洞遭入侵",
+ "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment ｜ 供应链实验：财富500强企业的 AI 智能体下载了研究人员投放的软件包",
+ "Booking.com warns of third-party breach exposing ID verification data": "Booking.com warns of third-party breach exposing ID verification data ｜ Booking.com 警告第三方泄露事件暴露身份验证数据",
+ "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests ｜ 与 Candiru 相关的微信漏洞利用可通过好友请求在安卓上实现零点击代码执行",
+ "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution ｜ Node.js 26 JSON.parse 严重漏洞或允许未经身份验证的远程代码执行",
+ "Hackers now exploit max-severity SAP NetWeaver flaw in attacks": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks ｜ 黑客已在攻击中利用最高严重等级的 SAP NetWeaver 漏洞",
+ "NemesIIS exploitation: From reconnaissance to ransomware": "NemesIIS exploitation: From reconnaissance to ransomware ｜ NemesIIS 漏洞利用：从侦察到勒索软件",
+ "PHP Security Updates Resolve Critical Code Execution Vulnerabilities": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities ｜ PHP 安全更新修复严重代码执行漏洞",
+ "PHP fixes two critical RCE flaws in Apache mod_php": "PHP fixes two critical RCE flaws in Apache mod_php ｜ PHP 修复 Apache mod_php 中两个严重 RCE 漏洞",
+ "Redis Development Systems Hacked, Customer Data Exposed": "Redis Development Systems Hacked, Customer Data Exposed ｜ Redis 开发系统遭黑客入侵，客户数据泄露",
+ "Redis suffers security breach exposing customer database backups": "Redis suffers security breach exposing customer database backups ｜ Redis 遭遇安全泄露事件，客户数据库备份暴露",
+ "What We Missed: Chinese Code Found in Air Force's Platform One": "What We Missed: Chinese Code Found in Air Force's Platform One ｜ 我们的疏漏：在美国空军 Platform One 平台中发现中国代码"
 }

@@ -1149,3 +1149,7 @@ https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-20
 https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/
 https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/
 https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/
+https://mp.weixin.qq.com/s/tkpXJa24Zy1VnR3Lv1DaBw
+https://mp.weixin.qq.com/s/bEXmusDZFTnQFScA9ZBm8w
+https://mp.weixin.qq.com/s/DssD74pkLUqC1jfPQWS5eQ
+https://mp.weixin.qq.com/s/cjdu4TUTbFWwGCrMwdzJrw

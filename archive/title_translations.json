@@ -170,5 +170,12 @@
  "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure ｜ 真正的挑战并非截止日期，而是清楚自身的风险敞口",
  "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching ｜ 黑客利用 FortiWeb 严重漏洞植入打补丁后仍可存活的管理员后门",
  "Security advisories aren’t always the starting gun for exploitation": "Security advisories aren’t always the starting gun for exploitation ｜ 安全通告并不总是漏洞利用的发令枪",
- "The real challenge isn’t the deadline, it’s knowing your exposure": "The real challenge isn’t the deadline, it’s knowing your exposure ｜ 真正的挑战不是截止日期，而是清楚自身的风险敞口"
+ "The real challenge isn’t the deadline, it’s knowing your exposure": "The real challenge isn’t the deadline, it’s knowing your exposure ｜ 真正的挑战不是截止日期，而是清楚自身的风险敞口",
+ "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived ｜ 今年 CVE 数量翻倍，但「漏洞末日」（Vulnpocalypse）尚未到来",
+ "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data ｜ Drupal 警告：严重 JSON:API 漏洞已在野利用，可暴露受限数据",
+ "Google opens its new zero-day hunting AI to vetted defenders only": "Google opens its new zero-day hunting AI to vetted defenders only ｜ 谷歌仅向经审核的防御者开放其新型零日漏洞狩猎 AI",
+ "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs ｜ 黑客利用 Barracuda 严重漏洞劫持邮件安全网关并擦除日志",
+ "Harness automates container image hardening to accelerate zero-day remediation": "Harness automates container image hardening to accelerate zero-day remediation ｜ Harness 自动化容器镜像加固，加速零日漏洞修复",
+ "New GhostBroker Android malware uses 133 exploits to root devices": "New GhostBroker Android malware uses 133 exploits to root devices ｜ 新型 GhostBroker 安卓恶意软件利用 133 个漏洞获取设备 root 权限",
+ "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources ｜ 产品展示：ANY.RUN 帮助 SOC 以相同资源分流并响应更多威胁"
 }

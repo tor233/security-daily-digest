@@ -1235,3 +1235,11 @@ https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-
 https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one
 https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/
 https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/
+https://mp.weixin.qq.com/s/9ZeG0ava4P2qrHDDWHDSiA
+https://mp.weixin.qq.com/s/dNmx73xywkZqM08QUEdCIA
+https://mp.weixin.qq.com/s/UuhlV9fOouwB9HsYMMVRtA
+https://mp.weixin.qq.com/s/NNJoIoyGFfizDJrzVioi2g
+https://mp.weixin.qq.com/s/ZepbwFLhb_7SCNIUarGByw
+https://mp.weixin.qq.com/s/WnUhjgmxaqDWLF2EvQM4xg
+https://mp.weixin.qq.com/s/ZB8PRKYm4IngoWjtjC2t-Q
+https://mp.weixin.qq.com/s/rg0a9Eq-6kG2PHz_BkFgKQ

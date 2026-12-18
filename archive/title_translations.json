@@ -193,5 +193,6 @@
  "PHP fixes two critical RCE flaws in Apache mod_php": "PHP fixes two critical RCE flaws in Apache mod_php ｜ PHP 修复 Apache mod_php 中两个严重 RCE 漏洞",
  "Redis Development Systems Hacked, Customer Data Exposed": "Redis Development Systems Hacked, Customer Data Exposed ｜ Redis 开发系统遭黑客入侵，客户数据泄露",
  "Redis suffers security breach exposing customer database backups": "Redis suffers security breach exposing customer database backups ｜ Redis 遭遇安全泄露事件，客户数据库备份暴露",
- "What We Missed: Chinese Code Found in Air Force's Platform One": "What We Missed: Chinese Code Found in Air Force's Platform One ｜ 我们的疏漏：在美国空军 Platform One 平台中发现中国代码"
+ "What We Missed: Chinese Code Found in Air Force's Platform One": "What We Missed: Chinese Code Found in Air Force's Platform One ｜ 我们的疏漏：在美国空军 Platform One 平台中发现中国代码",
+ "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL) ｜ PAN-SA-2026-0006 信息公告：PAN-OS 中开源软件（OSS）CVE 的影响评估（严重性：信息级）"
 }

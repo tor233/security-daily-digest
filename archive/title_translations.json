@@ -194,5 +194,10 @@
  "Redis Development Systems Hacked, Customer Data Exposed": "Redis Development Systems Hacked, Customer Data Exposed ｜ Redis 开发系统遭黑客入侵，客户数据泄露",
  "Redis suffers security breach exposing customer database backups": "Redis suffers security breach exposing customer database backups ｜ Redis 遭遇安全泄露事件，客户数据库备份暴露",
  "What We Missed: Chinese Code Found in Air Force's Platform One": "What We Missed: Chinese Code Found in Air Force's Platform One ｜ 我们的疏漏：在美国空军 Platform One 平台中发现中国代码",
- "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL) ｜ PAN-SA-2026-0006 信息公告：PAN-OS 中开源软件（OSS）CVE 的影响评估（严重性：信息级）"
+ "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL) ｜ PAN-SA-2026-0006 信息公告：PAN-OS 中开源软件（OSS）CVE 的影响评估（严重性：信息级）",
+ "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution ｜ ServiceNow AI 平台严重漏洞已在攻击中遭利用，可未认证执行代码",
+ "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts ｜ VMware 四个严重漏洞可实现虚拟机逃逸并在宿主机执行任意代码",
+ "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks ｜ 黑客在 cPanel 提权攻击中再利用 Acronis Backup 两个漏洞",
+ "Old OT vulnerabilities can stay dangerous for years": "Old OT vulnerabilities can stay dangerous for years ｜ 老旧 OT 漏洞可保持危险性长达数年",
+ "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability ｜ SonicWall 警告针对 SMA 1000 严重漏洞的疑似利用尝试"
 }

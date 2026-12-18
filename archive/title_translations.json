@@ -206,5 +206,8 @@
  "Critical Ping Identity Vulnerability Exploited in Attacks": "Critical Ping Identity Vulnerability Exploited in Attacks ｜ Ping Identity 严重漏洞已在攻击中遭利用",
  "Deloitte data breach exposed info of nearly 390,000 employees": "Deloitte data breach exposed info of nearly 390,000 employees ｜ 德勤数据泄露事件暴露近 39 万名员工信息",
  "New Barracuda ESG vulnerability exploited in zero-day attacks": "New Barracuda ESG vulnerability exploited in zero-day attacks ｜ Barracuda ESG 新漏洞已在零日攻击中遭利用",
- "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors ｜ 疑似伊朗黑客利用假冒大西洋理事会与 CBS 新闻网站投递后门"
+ "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors ｜ 疑似伊朗黑客利用假冒大西洋理事会与 CBS 新闻网站投递后门",
+ "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754) ｜ 攻击者利用 Barracuda ESG 漏洞获取 root 权限并删除日志条目（CVE-2026-151754）",
+ "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs ｜ 黑客利用 Mitel MiCollab 与 MiVoice 共八个漏洞，含严重 RCE 缺陷",
+ "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks ｜ 新型 Rust 编写的 SUOMIRAT 后门具备蠕虫传播能力，正通过 ClickFix 攻击投递"
 }

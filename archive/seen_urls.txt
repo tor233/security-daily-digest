@@ -1350,3 +1350,11 @@ https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
 https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
 https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/
 https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/
+https://mp.weixin.qq.com/s/P7pTW6SrSPPn33ULUVTvTw
+https://mp.weixin.qq.com/s/WlIwR9SCPN0QZIo63DOfMA
+https://mp.weixin.qq.com/s/OSustmxTCNYNGf4j2qwkGw
+https://mp.weixin.qq.com/s/DBjJvif37pFFw5AF76MEyA
+https://mp.weixin.qq.com/s/wE_Ci5Wh3lr2-mhffZ14vQ
+https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/

@@ -1341,3 +1341,12 @@ https://mp.weixin.qq.com/s/Yf6cSWd6YdFanxEtOncX9Q
 https://mp.weixin.qq.com/s/bvmlcSWWRtmD-DT-Nr0QAg
 https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/
 https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/
+https://mp.weixin.qq.com/s/8E-GXXH3KyRPqoUySGnRhw
+https://mp.weixin.qq.com/s/OA0YfwCdqHIbsD3y5ZAjsQ
+https://mp.weixin.qq.com/s/M-OJ-gHJmkrtg-PS4AdqIA
+https://mp.weixin.qq.com/s/swwFJR1pVY0aHPocyo0l3g
+https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html
+https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
+https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
+https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/
+https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/

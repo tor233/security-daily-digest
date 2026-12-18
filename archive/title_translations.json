@@ -199,5 +199,7 @@
  "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts ｜ VMware 四个严重漏洞可实现虚拟机逃逸并在宿主机执行任意代码",
  "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks ｜ 黑客在 cPanel 提权攻击中再利用 Acronis Backup 两个漏洞",
  "Old OT vulnerabilities can stay dangerous for years": "Old OT vulnerabilities can stay dangerous for years ｜ 老旧 OT 漏洞可保持危险性长达数年",
- "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability ｜ SonicWall 警告针对 SMA 1000 严重漏洞的疑似利用尝试"
+ "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability ｜ SonicWall 警告针对 SMA 1000 严重漏洞的疑似利用尝试",
+ "Barracuda Warns of Third Exploited ESG Vulnerability Since November": "Barracuda Warns of Third Exploited ESG Vulnerability Since November ｜ Barracuda 警告：11 月以来第三个遭利用的 ESG 漏洞",
+ "Booking.com discloses second breach this year, customers’ ID verification data exposed": "Booking.com discloses second breach this year, customers’ ID verification data exposed ｜ Booking.com 披露今年第二起泄露事件，客户身份验证数据遭暴露"
 }

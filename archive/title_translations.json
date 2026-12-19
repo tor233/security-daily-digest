@@ -211,5 +211,6 @@
  "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs ｜ 黑客利用 Mitel MiCollab 与 MiVoice 共八个漏洞，含严重 RCE 缺陷",
  "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks ｜ 新型 Rust 编写的 SUOMIRAT 后门具备蠕虫传播能力，正通过 ClickFix 攻击投递",
  "Quest Diagnostics breach exposes health data of 2.45 million patients": "Quest Diagnostics breach exposes health data of 2.45 million patients ｜ Quest Diagnostics 数据泄露事件暴露 245 万患者健康数据",
- "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers ｜ 黑客利用 Acronis Backup 插件两个漏洞威胁 Linux 托管服务器"
+ "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers ｜ 黑客利用 Acronis Backup 插件两个漏洞威胁 Linux 托管服务器",
+ "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks ｜ Acronis cPanel 备份插件新漏洞已在攻击中遭利用"
 }

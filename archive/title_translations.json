@@ -210,5 +210,6 @@
  "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754) ｜ 攻击者利用 Barracuda ESG 漏洞获取 root 权限并删除日志条目（CVE-2026-151754）",
  "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs ｜ 黑客利用 Mitel MiCollab 与 MiVoice 共八个漏洞，含严重 RCE 缺陷",
  "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks ｜ 新型 Rust 编写的 SUOMIRAT 后门具备蠕虫传播能力，正通过 ClickFix 攻击投递",
- "Quest Diagnostics breach exposes health data of 2.45 million patients": "Quest Diagnostics breach exposes health data of 2.45 million patients ｜ Quest Diagnostics 数据泄露事件暴露 245 万患者健康数据"
+ "Quest Diagnostics breach exposes health data of 2.45 million patients": "Quest Diagnostics breach exposes health data of 2.45 million patients ｜ Quest Diagnostics 数据泄露事件暴露 245 万患者健康数据",
+ "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers ｜ 黑客利用 Acronis Backup 插件两个漏洞威胁 Linux 托管服务器"
 }

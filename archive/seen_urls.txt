@@ -1358,3 +1358,7 @@ https://mp.weixin.qq.com/s/wE_Ci5Wh3lr2-mhffZ14vQ
 https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
 https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
 https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/
+https://mp.weixin.qq.com/s/SI1pVr4wvYaaTxBR3lt7Vg
+https://mp.weixin.qq.com/s/Ue9GqBeApMYv59_JDvR1ug
+https://mp.weixin.qq.com/s/gjFKd2R3reztvqqh3XzvvA
+https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/

@@ -1396,3 +1396,5 @@ https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
 https://mp.weixin.qq.com/s/BrsGte_vrQ-MRZKU6xKjUQ
 https://mp.weixin.qq.com/s/f4kceVFRlBiYoLgpSsL6ZQ
 https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/
+https://mp.weixin.qq.com/s/7z9FBIQJtCRFq8hbSDWLGA
+https://mp.weixin.qq.com/s/fb2JAFmdGFmmp4K1WD4aTQ

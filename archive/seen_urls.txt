@@ -1434,3 +1434,7 @@ https://mp.weixin.qq.com/s/5Ekrp7og8MgnNwt2vX7Trg
 https://mp.weixin.qq.com/s/rUvckd_ckNyvVdN5G1nfKQ
 https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/
 https://mp.weixin.qq.com/s/Bx691KnyMNkdU9NOUC1vPw
+https://mp.weixin.qq.com/s/GYcTxumw50Gurvx34N_XFQ
+https://mp.weixin.qq.com/s/OH75xEdvzPHpj2mcdUuJAA
+https://mp.weixin.qq.com/s/8nMEMR5GELKK5N1kG1ltKg
+https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/

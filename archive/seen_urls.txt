@@ -1460,3 +1460,7 @@ https://mp.weixin.qq.com/s/puxxlCUnNNl1J7ds92xzBQ
 https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/
 https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/
 https://securelist.com/structured-approach-to-siem-operations/122372/
+https://mp.weixin.qq.com/s/P_bLpSwJcaD58w-3B4_dtQ
+https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html
+https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/
+https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/

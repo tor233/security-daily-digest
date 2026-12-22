@@ -233,5 +233,9 @@
  "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code ｜ OpenAI 的 GPT-6.2 Cyber 无需源代码即可发现并修复漏洞",
  "1 Million Email Addresses Exposed in Nestle Data Breach": "1 Million Email Addresses Exposed in Nestle Data Breach ｜ 雀巢数据泄露事件致 100 万个邮箱地址曝光",
  "Apple patches MobileBackup zero-day flaw exploited in attacks": "Apple patches MobileBackup zero-day flaw exploited in attacks ｜ 苹果修复已遭在野利用的 MobileBackup 零日漏洞",
- "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym ｜ 斗象 MopMonk 安全大模型将 DeepSeek 在 ExploitGym 上的得分提升 58%"
+ "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym ｜ 斗象 MopMonk 安全大模型将 DeepSeek 在 ExploitGym 上的得分提升 58%",
+ "Airia expands AI control plane with agent identity and delegation controls": "Airia expands AI control plane with agent identity and delegation controls ｜ Airia 扩展 AI 控制平面，新增智能体身份与委派控制",
+ "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code ｜ OpenAI 推出 GPT-6.2 Cyber：无需源代码即可发现并修复漏洞",
+ "Vercel removes 9,100 malicious AI skills stealing Windows credentials": "Vercel removes 9,100 malicious AI skills stealing Windows credentials ｜ Vercel 下架 9100 个窃取 Windows 凭据的恶意 AI 技能",
+ "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages ｜ 零点击 RCE 攻击链可经 Google Messages 接管设备"
 }

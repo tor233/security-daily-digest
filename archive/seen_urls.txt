@@ -1512,3 +1512,12 @@ https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-target
 https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/
 https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/
 https://mp.weixin.qq.com/s/75JwRJMgILly-Yi3d1YjGQ
+https://mp.weixin.qq.com/s/ey9oTUvFRKVGNiaS-DRC6A
+https://mp.weixin.qq.com/s/QXH01CZBF8iPqmbhRK10Sg
+https://mp.weixin.qq.com/s/sNXfy7G7RU17uMWcENOYNA
+https://mp.weixin.qq.com/s/pErKveds7uoiUk0ZxQRsFw
+https://mp.weixin.qq.com/s/TnB6iIJp5yW6GBhwJHpRow
+https://mp.weixin.qq.com/s/j8kB78vQ6H-XlpQzOusU7g
+https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
+https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/
+https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/

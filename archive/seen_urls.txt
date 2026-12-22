@@ -1464,3 +1464,8 @@ https://mp.weixin.qq.com/s/P_bLpSwJcaD58w-3B4_dtQ
 https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html
 https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/
 https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/
+https://mp.weixin.qq.com/s/kcd4HXodw-PoqroZqR-xLw
+https://mp.weixin.qq.com/s/SAIt0TgDLH6KH_iMLWrjiw
+https://mp.weixin.qq.com/s/hd34UK1RXPjskxn7G9TZSQ
+https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/
+https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/

@@ -244,5 +244,8 @@
  "A 90-day plan for securing enterprise AI": "A 90-day plan for securing enterprise AI ｜ 保障企业 AI 安全的 90 天计划",
  "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks ｜ Trellix 严重漏洞被关联至零日攻击",
  "AI-driven attack forces Ivanti to shut down its cloud ITSM platform": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform ｜ AI 驱动的攻击迫使 Ivanti 关闭其云端 ITSM 平台",
- "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day ｜ CISA 呼吁紧急修复正被当作 0day 利用的 ServiceNow 漏洞"
+ "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day ｜ CISA 呼吁紧急修复正被当作 0day 利用的 ServiceNow 漏洞",
+ "ServiceNow warns of AI Platform zero-day exploited in attacks": "ServiceNow warns of AI Platform zero-day exploited in attacks ｜ ServiceNow 警告 AI Platform 零日漏洞已在攻击中被利用",
+ "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability ｜ 单日披露 548 个 Linux 内核 CVE，由一处存在 14 年之久的本地内核内存读取漏洞领衔",
+ "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach ｜ Redis 确认数据泄露事件系攻击者使用被盗凭据实施未授权访问"
 }

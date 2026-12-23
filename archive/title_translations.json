@@ -247,5 +247,10 @@
  "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day ｜ CISA 呼吁紧急修复正被当作 0day 利用的 ServiceNow 漏洞",
  "ServiceNow warns of AI Platform zero-day exploited in attacks": "ServiceNow warns of AI Platform zero-day exploited in attacks ｜ ServiceNow 警告 AI Platform 零日漏洞已在攻击中被利用",
  "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability ｜ 单日披露 548 个 Linux 内核 CVE，由一处存在 14 年之久的本地内核内存读取漏洞领衔",
- "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach ｜ Redis 确认数据泄露事件系攻击者使用被盗凭据实施未授权访问"
+ "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach ｜ Redis 确认数据泄露事件系攻击者使用被盗凭据实施未授权访问",
+ "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner ｜ Anthropic 称开源维护者已修复其 AI 扫描器发现的 21,337 个漏洞",
+ "Casio says Yotpo breach exposed 1.35 million customer records": "Casio says Yotpo breach exposed 1.35 million customer records ｜ 卡西欧称 Yotpo 数据泄露事件暴露 135 万条客户记录",
+ "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords ｜ MongoDB Ops Manager 严重漏洞允许未认证攻击者重置管理员密码",
+ "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code ｜ Grafana 修复严重 SQL 表达式漏洞，查看者可能借此执行任意代码",
+ "InfraTrust warns of exploited network device flaws, AI-powered attacks": "InfraTrust warns of exploited network device flaws, AI-powered attacks ｜ InfraTrust 警告网络设备漏洞正遭在野利用及 AI 驱动的攻击"
 }

@@ -1593,3 +1593,13 @@ https://mp.weixin.qq.com/s/dDI1TXaaMqk_VOUNVwMZ-w
 https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
 https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html
 https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html
+https://mp.weixin.qq.com/s/pZorasFZfoF_CacZKb_TBA
+https://mp.weixin.qq.com/s/p2J8TJRyJ2kZWXHhlk0OqQ
+https://mp.weixin.qq.com/s/_q4uEykBFEcREV8jjVQKKQ
+https://mp.weixin.qq.com/s/3TlKb5qamOiQnPWnZZGIUg
+https://mp.weixin.qq.com/s/QlIvYEkplb2KLqWet-VNMg
+https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html
+https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html
+https://thehackernews.com/2026/12/grafana-patches-critical-sql.html
+https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/
+https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/

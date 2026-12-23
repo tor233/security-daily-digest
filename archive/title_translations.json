@@ -238,5 +238,7 @@
  "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code ｜ OpenAI 推出 GPT-6.2 Cyber：无需源代码即可发现并修复漏洞",
  "Vercel removes 9,100 malicious AI skills stealing Windows credentials": "Vercel removes 9,100 malicious AI skills stealing Windows credentials ｜ Vercel 下架 9100 个窃取 Windows 凭据的恶意 AI 技能",
  "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages ｜ 零点击 RCE 攻击链可经 Google Messages 接管设备",
- "Insurance giant Sompo warns of breach exposing 27.6 million records": "Insurance giant Sompo warns of breach exposing 27.6 million records ｜ 保险巨头 Sompo 警告数据泄露事件暴露 2760 万条记录"
+ "Insurance giant Sompo warns of breach exposing 27.6 million records": "Insurance giant Sompo warns of breach exposing 27.6 million records ｜ 保险巨头 Sompo 警告数据泄露事件暴露 2760 万条记录",
+ "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL) ｜ PHP 严重漏洞（CVE-2026-109618、CVE-2026-109619）对 Palo Alto Networks 产品的影响（严重程度：严重）",
+ "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL) ｜ 产品组合状态：Brotli 漏洞（CVE-2026-111497）对 Palo Alto Networks 产品的影响（严重程度：严重）"
 }

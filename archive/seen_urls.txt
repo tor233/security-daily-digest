@@ -1538,3 +1538,14 @@ https://mp.weixin.qq.com/s/cz-mOdCs5Eu29ROKx5o5Qg
 https://mp.weixin.qq.com/s/ZDHCwNw6scp9uYWBaRCngg
 https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/
 https://mp.weixin.qq.com/s/NzQm8vYwNGqAilm4hSs6FA
+https://mp.weixin.qq.com/s/fWwbW7f4LNmpXV2o-wp85Q
+https://mp.weixin.qq.com/s/vkjk6udksNCYlFj4XvMIzQ
+https://mp.weixin.qq.com/s/nF6HrpC_hUkYVg3VheSvww
+https://mp.weixin.qq.com/s/66ishq20JdqiMLG47fNDJQ
+https://mp.weixin.qq.com/s/DLN9STyQ5IJJ9h4gSJ41Sg
+https://mp.weixin.qq.com/s/U-qLdSfYC5qgAjL6GxlT0Q
+https://mp.weixin.qq.com/s/I-LQ9SONVKHs4yJ7abdKrg
+https://mp.weixin.qq.com/s/6kr9TaGI479Gbpp108Pibw
+https://mp.weixin.qq.com/s/BqEjQE-tciaApbgvk0vjTQ
+https://security.paloaltonetworks.com/CVE-2026-111497
+https://security.paloaltonetworks.com/CVE-2026-109618

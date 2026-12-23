@@ -242,5 +242,7 @@
  "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL) ｜ PHP 严重漏洞（CVE-2026-109618、CVE-2026-109619）对 Palo Alto Networks 产品的影响（严重程度：严重）",
  "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL) ｜ 产品组合状态：Brotli 漏洞（CVE-2026-111497）对 Palo Alto Networks 产品的影响（严重程度：严重）",
  "A 90-day plan for securing enterprise AI": "A 90-day plan for securing enterprise AI ｜ 保障企业 AI 安全的 90 天计划",
- "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks ｜ Trellix 严重漏洞被关联至零日攻击"
+ "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks ｜ Trellix 严重漏洞被关联至零日攻击",
+ "AI-driven attack forces Ivanti to shut down its cloud ITSM platform": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform ｜ AI 驱动的攻击迫使 Ivanti 关闭其云端 ITSM 平台",
+ "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day ｜ CISA 呼吁紧急修复正被当作 0day 利用的 ServiceNow 漏洞"
 }

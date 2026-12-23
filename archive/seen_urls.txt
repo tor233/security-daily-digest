@@ -1549,3 +1549,6 @@ https://mp.weixin.qq.com/s/6kr9TaGI479Gbpp108Pibw
 https://mp.weixin.qq.com/s/BqEjQE-tciaApbgvk0vjTQ
 https://security.paloaltonetworks.com/CVE-2026-111497
 https://security.paloaltonetworks.com/CVE-2026-109618
+https://mp.weixin.qq.com/s/xLkHxq2deiMxJ2yeaAMWCA
+https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/
+https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/

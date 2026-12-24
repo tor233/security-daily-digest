@@ -1603,3 +1603,11 @@ https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html
 https://thehackernews.com/2026/12/grafana-patches-critical-sql.html
 https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/
 https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/
+https://mp.weixin.qq.com/s/XrVwMHp0h8qIb0V2yWi5zg
+https://mp.weixin.qq.com/s/7j7W7QI2IJx3MSXyXxRRJg
+https://mp.weixin.qq.com/s/CM7J8u5P__iTIQF_3vUjFQ
+https://mp.weixin.qq.com/s/BQ_mMJcrRuqY9noQzLYIDg
+https://mp.weixin.qq.com/s/TBrtQv8Aa1_EpKASJbnnNA
+https://mp.weixin.qq.com/s/eqJnMh6IC4Xdq9ReYrp6lw
+https://mp.weixin.qq.com/s/TsIxK6ANT-Y6ovkP6gxKyw
+https://mp.weixin.qq.com/s/J8VFPOkYjVQMzqrNdAtKYg

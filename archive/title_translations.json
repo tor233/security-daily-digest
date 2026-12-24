@@ -252,5 +252,7 @@
  "Casio says Yotpo breach exposed 1.35 million customer records": "Casio says Yotpo breach exposed 1.35 million customer records ｜ 卡西欧称 Yotpo 数据泄露事件暴露 135 万条客户记录",
  "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords ｜ MongoDB Ops Manager 严重漏洞允许未认证攻击者重置管理员密码",
  "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code ｜ Grafana 修复严重 SQL 表达式漏洞，查看者可能借此执行任意代码",
- "InfraTrust warns of exploited network device flaws, AI-powered attacks": "InfraTrust warns of exploited network device flaws, AI-powered attacks ｜ InfraTrust 警告网络设备漏洞正遭在野利用及 AI 驱动的攻击"
+ "InfraTrust warns of exploited network device flaws, AI-powered attacks": "InfraTrust warns of exploited network device flaws, AI-powered attacks ｜ InfraTrust 警告网络设备漏洞正遭在野利用及 AI 驱动的攻击",
+ "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files ｜ 黑客利用 Quantum CatDV 两个零日漏洞创建管理员账户并写入文件",
+ "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner ｜ 开源项目修复 Anthropic AI 扫描器报告的 2.1 万个问题"
 }

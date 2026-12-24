@@ -254,5 +254,7 @@
  "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code ｜ Grafana 修复严重 SQL 表达式漏洞，查看者可能借此执行任意代码",
  "InfraTrust warns of exploited network device flaws, AI-powered attacks": "InfraTrust warns of exploited network device flaws, AI-powered attacks ｜ InfraTrust 警告网络设备漏洞正遭在野利用及 AI 驱动的攻击",
  "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files ｜ 黑客利用 Quantum CatDV 两个零日漏洞创建管理员账户并写入文件",
- "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner ｜ 开源项目修复 Anthropic AI 扫描器报告的 2.1 万个问题"
+ "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner ｜ 开源项目修复 Anthropic AI 扫描器报告的 2.1 万个问题",
+ "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw ｜ 攻击者利用 Trellix HX 的 3 个严重漏洞，含一个 CVSS 10.0 命令执行漏洞",
+ "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM ｜ 检测操作系统漏洞：我们在 Kaspersky VM 中遇到的问题及解决过程"
 }

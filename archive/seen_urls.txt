@@ -1655,3 +1655,7 @@ https://mp.weixin.qq.com/s/sIkJYcQzWtp7wTh8AaevSg
 https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
 https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
 https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
+https://mp.weixin.qq.com/s/jiI56fp078xANiKR1FHfKw
+https://mrxn.net/jswz/mitmcap-CVE-2026-114015.html
+https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
+https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/

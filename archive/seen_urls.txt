@@ -1642,3 +1642,16 @@ https://mp.weixin.qq.com/s/At25qzw7_99MKG2tHcPJfg
 https://mp.weixin.qq.com/s/qAB9T_ZWaPVZgLooWA9kcw
 https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
 https://securelist.com/operation-system-vulnerability-management/122477/
+https://mp.weixin.qq.com/s/O1kMulblEAr3-BQsKUQFSw
+https://mp.weixin.qq.com/s/I31IEdKt5xORn_QqzDhb2w
+https://mp.weixin.qq.com/s/Ma_C7M7YF8iDa6H8Rvyrwg
+https://mp.weixin.qq.com/s/_r-o3Z51mOM8RDFMU38BuQ
+https://mp.weixin.qq.com/s/T4tWUruwoUzt79QJOc-D5A
+https://mp.weixin.qq.com/s/dGbEajpeVuMjPYqadbA--w
+https://mp.weixin.qq.com/s/isn2oSK2d34r31rOalUXMw
+https://mp.weixin.qq.com/s/YMuBp0L0e87ivk_LdezWOg
+https://mp.weixin.qq.com/s/o1TrnXSMyyYoDHBNdqbR7g
+https://mp.weixin.qq.com/s/sIkJYcQzWtp7wTh8AaevSg
+https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
+https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
+https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/

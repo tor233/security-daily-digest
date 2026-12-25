@@ -263,5 +263,6 @@
  "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks ｜ PaperCut NG、MF 服务器遭 AI 辅助零日攻击",
  "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers ｜ PaperCut 警告：面向互联网的 NG/MF 服务器多个未修补漏洞正遭在野利用",
  "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian ｜ 谷歌发现藏匿于 Ubuntu 和 Debian 随附 Anacron 软件包中的 Linux 后门",
- "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap ｜ iOS 证书缺陷可让附近攻击者迫使 iPhone 无需点击即打开 AirDrop 中的 PDF 文件"
+ "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap ｜ iOS 证书缺陷可让附近攻击者迫使 iPhone 无需点击即打开 AirDrop 中的 PDF 文件",
+ "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track ｜ 研究人员发现 3 个 wolfSSL 客户端证书绕过漏洞，已全部修复但未分配 CVE 编号"
 }

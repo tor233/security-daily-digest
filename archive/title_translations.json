@@ -264,5 +264,8 @@
  "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers ｜ PaperCut 警告：面向互联网的 NG/MF 服务器多个未修补漏洞正遭在野利用",
  "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian ｜ 谷歌发现藏匿于 Ubuntu 和 Debian 随附 Anacron 软件包中的 Linux 后门",
  "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap ｜ iOS 证书缺陷可让附近攻击者迫使 iPhone 无需点击即打开 AirDrop 中的 PDF 文件",
- "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track ｜ 研究人员发现 3 个 wolfSSL 客户端证书绕过漏洞，已全部修复但未分配 CVE 编号"
+ "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track ｜ 研究人员发现 3 个 wolfSSL 客户端证书绕过漏洞，已全部修复但未分配 CVE 编号",
+ "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version ｜ Adminer 修复严重预认证 RCE 漏洞，但官方 Docker 镜像仍搭载存在漏洞的版本",
+ "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux ｜ 谷歌发现潜伏一年的 Anacron 后门，影响 Debian、Ubuntu 与 Kali Linux",
+ "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds ｜ 黑客利用 Coinbase 充值处理漏洞窃取企业资金"
 }

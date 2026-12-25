@@ -1715,3 +1715,7 @@ https://mp.weixin.qq.com/s/XcZ8dciWvW_NFTgabCTbXg
 https://mp.weixin.qq.com/s/8OaIRrRjPv-ggDSERttmtA
 https://mp.weixin.qq.com/s/mIjKq8geoi2zOSkTNz833w
 https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+https://mp.weixin.qq.com/s/gPa_UhNk0FYei5jey7BIhA
+https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
+https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/

@@ -1680,3 +1680,17 @@ https://mp.weixin.qq.com/s/ZQlc2tJE-lVspssfPmZq3w
 https://mp.weixin.qq.com/s/JZWBZsXePMSrBa1ZsL2wcw
 https://mp.weixin.qq.com/s/ZiQDPIdKIxZKWEWmg4gEdw
 https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509198&idx=1&sn=f1b0baef06bf8fcabd86172866bd71d6
+https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486602&idx=1&sn=6970afa5d2fdc0eb46ead3062e8ebc4f
+https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528030&idx=2&sn=a274f9b4f063aeecf46c7e3dff2282cd
+https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528030&idx=1&sn=9d3b331413a66258685a5ec2e477e1a9
+https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625601&idx=3&sn=f7479b539428e0f34903c28dce604199
+https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625601&idx=2&sn=b2b1f0076510334575a04e5168872c3a
+https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508521&idx=1&sn=9e3cc30f32b66c2e23e3dc90c67e2bb6
+https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080484&idx=2&sn=40d424d54b73e7bfaa09243169eea43e
+https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544918&idx=1&sn=6da4478832f1116cf6e039b6617eec28
+https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526773&idx=2&sn=7d6628f1e0c4e9d3e6b55d8f2170439e
+https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526773&idx=1&sn=88b1b976a101b821f24837045d6bc7cf
+https://mp.weixin.qq.com/s?__biz=MzA3NzE2ODk1Mg==&mid=2647801762&idx=1&sn=6d2ea8a4ef11a58c44dbcb528e57379e
+https://mp.weixin.qq.com/s/3aU_0y31wCxtstZMO_jRTw
+https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html

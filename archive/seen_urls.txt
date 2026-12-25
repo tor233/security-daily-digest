@@ -1659,3 +1659,5 @@ https://mp.weixin.qq.com/s/jiI56fp078xANiKR1FHfKw
 https://mrxn.net/jswz/mitmcap-CVE-2026-114015.html
 https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
 https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+https://mp.weixin.qq.com/s/hHoNRbn4FkTeFdc7O2eyaQ
+https://mp.weixin.qq.com/s/BMkPs7Q1tMEvwtie3WC8dA

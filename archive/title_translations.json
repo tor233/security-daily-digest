@@ -267,5 +267,6 @@
  "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track ｜ 研究人员发现 3 个 wolfSSL 客户端证书绕过漏洞，已全部修复但未分配 CVE 编号",
  "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version ｜ Adminer 修复严重预认证 RCE 漏洞，但官方 Docker 镜像仍搭载存在漏洞的版本",
  "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux ｜ 谷歌发现潜伏一年的 Anacron 后门，影响 Debian、Ubuntu 与 Kali Linux",
- "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds ｜ 黑客利用 Coinbase 充值处理漏洞窃取企业资金"
+ "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds ｜ 黑客利用 Coinbase 充值处理漏洞窃取企业资金",
+ "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs ｜ Nexi 泄露事件暴露约 4.2 万笔交易的银行卡数据，含部分 CVV 码"
 }

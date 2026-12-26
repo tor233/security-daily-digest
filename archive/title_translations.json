@@ -268,5 +268,6 @@
  "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version ｜ Adminer 修复严重预认证 RCE 漏洞，但官方 Docker 镜像仍搭载存在漏洞的版本",
  "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux ｜ 谷歌发现潜伏一年的 Anacron 后门，影响 Debian、Ubuntu 与 Kali Linux",
  "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds ｜ 黑客利用 Coinbase 充值处理漏洞窃取企业资金",
- "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs ｜ Nexi 泄露事件暴露约 4.2 万笔交易的银行卡数据，含部分 CVV 码"
+ "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs ｜ Nexi 泄露事件暴露约 4.2 万笔交易的银行卡数据，含部分 CVV 码",
+ "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals ｜ Coinbase 证实圣诞节当日遭漏洞利用攻击，价值 8000 万美元的加密货币被提取"
 }

@@ -1719,3 +1719,5 @@ https://mp.weixin.qq.com/s/gPa_UhNk0FYei5jey7BIhA
 https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
 https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
 https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+https://mp.weixin.qq.com/s/ey1zo-YFbx-dy4vAyNKodA
+https://mp.weixin.qq.com/s/H8nmdX5HTGMmemujCPeHdQ

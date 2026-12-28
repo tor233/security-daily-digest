@@ -1793,3 +1793,16 @@ https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
 https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
 https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
 https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/
+https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494579&idx=1&sn=5fe5dba276ed9dc5d44a0ed5eeede79e
+https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508690&idx=1&sn=6f93365bec9e79b9b7e5930bd5b6d7cd
+https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497232&idx=1&sn=607060589e5936821bd58d0ea49c3999
+https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486639&idx=1&sn=b35f70a946209fe0cf72043c85a937a4
+https://mp.weixin.qq.com/s/t6MD4SNcUZe_JMpMsxlJ4g
+https://mp.weixin.qq.com/s/RGxNLd3kQLs5Dhydg19eZg
+https://mp.weixin.qq.com/s/8rYVNV-HtrVJeuMpwtnsSg
+https://mp.weixin.qq.com/s/i_3hOUIlGQqiwHmSiP4_tw
+https://mp.weixin.qq.com/s/SmdaCBUs4eSMQzjfUkmvPw
+https://mp.weixin.qq.com/s/VIWXPU0Ss5ARUAyMSUACrw
+https://mp.weixin.qq.com/s/toPE7GaWNoMiJyDZRYjuPg
+https://mp.weixin.qq.com/s/5vdvVQTQSn_Sq5LsclSZ-g
+https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/

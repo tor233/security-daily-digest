@@ -270,5 +270,9 @@
  "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds ｜ 黑客利用 Coinbase 充值处理漏洞窃取企业资金",
  "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs ｜ Nexi 泄露事件暴露约 4.2 万笔交易的银行卡数据，含部分 CVV 码",
  "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals ｜ Coinbase 证实圣诞节当日遭漏洞利用攻击，价值 8000 万美元的加密货币被提取",
- "Vodafone data breach exposes banking details of some UK customers": "Vodafone data breach exposes banking details of some UK customers ｜ 沃达丰数据泄露事件暴露部分英国客户银行信息"
+ "Vodafone data breach exposes banking details of some UK customers": "Vodafone data breach exposes banking details of some UK customers ｜ 沃达丰数据泄露事件暴露部分英国客户银行信息",
+ "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled ｜ Apache ActiveMQ 严重漏洞：启用 WebSockets 的 Broker 可遭未授权远程代码执行",
+ "Free open-source scanner finds AWS roles that can make themselves admin": "Free open-source scanner finds AWS roles that can make themselves admin ｜ 免费开源扫描器可发现能自我提权为管理员的 AWS 角色",
+ "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public ｜ HaloPSA 免登录利用漏洞公开后，Halo 将整个托管 PSA 平台下线",
+ "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved ｜ 入侵者攻破 Mistral AI 的 Vibe 沙箱，客户代码与密钥泄露问题仍未解决"
 }

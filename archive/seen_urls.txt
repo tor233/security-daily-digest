@@ -1893,3 +1893,11 @@ https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
 https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html
 https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
 https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
+https://mp.weixin.qq.com/s/uTZ0TUe0atPDW51t4lY8cw
+https://mp.weixin.qq.com/s/CdFUDlB6CVe7wtpT514XTg
+https://mp.weixin.qq.com/s/lRvSPD6P25Ru9410N2j9HQ
+https://mp.weixin.qq.com/s/K1NPfg1ucRSUK3-ZpQscag
+https://mp.weixin.qq.com/s/QxqX2xcJzCRf2DuQxnnlYg
+https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
+https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
+https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/

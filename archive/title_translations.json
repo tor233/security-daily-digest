@@ -290,5 +290,8 @@
  "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws ｜ CISA 警告：SonicWall、Movable Type 与 Rocket Software 漏洞正遭活跃攻击利用",
  "Citrix Cloud Service Hacked via Known Apache Vulnerability": "Citrix Cloud Service Hacked via Known Apache Vulnerability ｜ Citrix 云服务因已知 Apache 漏洞遭黑客入侵",
  "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure ｜ HaloPSA 零日漏洞 Halo2Shell 在披露仅一天后即遭利用",
- "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code ｜ Laravel Livewire 修复严重漏洞：未授权攻击者可借此执行 PHP 代码"
+ "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code ｜ Laravel Livewire 修复严重漏洞：未授权攻击者可借此执行 PHP 代码",
+ "Hackers exploit critical RCE flaw in ByteDance AI agent": "Hackers exploit critical RCE flaw in ByteDance AI agent ｜ 黑客利用字节跳动 AI 智能体中的严重 RCE 漏洞",
+ "PaperCut patches seven flaws exploited in zero-day attacks": "PaperCut patches seven flaws exploited in zero-day attacks ｜ PaperCut 修复七个已在零日攻击中被利用的漏洞",
+ "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough ｜ QEMU 虚拟机逃逸漏洞迫使 VPS 断电重启，托管服务商警告仅靠重启并不足够"
 }

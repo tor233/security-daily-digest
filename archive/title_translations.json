@@ -283,5 +283,8 @@
  "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server ｜ mailcow 警告：针对 SOGo 漏洞的攻击可暴露服务器上所有邮箱",
  "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers ｜ Halo 确认黑客正利用 Halo2Shell 攻击未打补丁的自托管 HaloPSA 服务器",
  "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One ｜ Lantern VPN 泄露事件暴露 Android 与 Linux 签名密钥，官方直接下载的 APK 仍在使用其中之一",
- "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution ｜ PaperCut 发布紧急补丁：攻击者串联多达 4 个漏洞实现远程代码执行"
+ "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution ｜ PaperCut 发布紧急补丁：攻击者串联多达 4 个漏洞实现远程代码执行",
+ "CISA confirms SonicWall auth bypass now exploited in attacks": "CISA confirms SonicWall auth bypass now exploited in attacks ｜ CISA 确认 SonicWall 认证绕过漏洞已在攻击中遭利用",
+ "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages ｜ 黑客正利用 CVSS 10.0 满分字节跳动 UI-TARS 漏洞，3 个 npm 包仍未修复",
+ "PaperCut Rolls Out Patches for Exploited Zero-Days": "PaperCut Rolls Out Patches for Exploited Zero-Days ｜ PaperCut 发布补丁修复已遭在野利用的零日漏洞"
 }

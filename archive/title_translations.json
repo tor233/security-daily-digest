@@ -286,5 +286,9 @@
  "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution ｜ PaperCut 发布紧急补丁：攻击者串联多达 4 个漏洞实现远程代码执行",
  "CISA confirms SonicWall auth bypass now exploited in attacks": "CISA confirms SonicWall auth bypass now exploited in attacks ｜ CISA 确认 SonicWall 认证绕过漏洞已在攻击中遭利用",
  "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages ｜ 黑客正利用 CVSS 10.0 满分字节跳动 UI-TARS 漏洞，3 个 npm 包仍未修复",
- "PaperCut Rolls Out Patches for Exploited Zero-Days": "PaperCut Rolls Out Patches for Exploited Zero-Days ｜ PaperCut 发布补丁修复已遭在野利用的零日漏洞"
+ "PaperCut Rolls Out Patches for Exploited Zero-Days": "PaperCut Rolls Out Patches for Exploited Zero-Days ｜ PaperCut 发布补丁修复已遭在野利用的零日漏洞",
+ "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws ｜ CISA 警告：SonicWall、Movable Type 与 Rocket Software 漏洞正遭活跃攻击利用",
+ "Citrix Cloud Service Hacked via Known Apache Vulnerability": "Citrix Cloud Service Hacked via Known Apache Vulnerability ｜ Citrix 云服务因已知 Apache 漏洞遭黑客入侵",
+ "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure ｜ HaloPSA 零日漏洞 Halo2Shell 在披露仅一天后即遭利用",
+ "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code ｜ Laravel Livewire 修复严重漏洞：未授权攻击者可借此执行 PHP 代码"
 }

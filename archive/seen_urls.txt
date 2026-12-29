@@ -1880,3 +1880,16 @@ https://mp.weixin.qq.com/s/ZTP9Z_6-ugB31Scu8PqUTA
 https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
 https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/
 https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/
+https://mp.weixin.qq.com/s/jutozrUZh8npdsCxKJzWrg
+https://mp.weixin.qq.com/s/_-VeXBasVQQK-RX7zO0F5Q
+https://mp.weixin.qq.com/s/ey9je27_vzqltkgg2rVseg
+https://mp.weixin.qq.com/s/nYlxtl-jRanhjvu_39pDBQ
+https://mp.weixin.qq.com/s/FRxds27htxhRwOffzFCUhw
+https://mp.weixin.qq.com/s/m1KMerYXWbvHfYEqgrPmiw
+https://mp.weixin.qq.com/s/dI8RH2JYPXz7Awp8FxzPJA
+https://mp.weixin.qq.com/s/IFHZYEMeTtEgvaBouSziwA
+https://mp.weixin.qq.com/s/2Jq9pk2_ns-_hZcexXUd-Q
+https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
+https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html
+https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
+https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/

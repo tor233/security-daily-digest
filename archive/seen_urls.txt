@@ -1967,3 +1967,8 @@ https://mp.weixin.qq.com/s/N1OudUcn80OgiLKQdyxhrw
 https://mp.weixin.qq.com/s/wNAND954maQWbZ8Vr2FWdw
 https://mp.weixin.qq.com/s/HcXm831Rvdx0rB_F7QA5eA
 https://mp.weixin.qq.com/s/jilUyyMqWgNLOHbra8DzEw
+https://mp.weixin.qq.com/s/sj8Pe7scSxzdSELObAqz-Q
+https://mp.weixin.qq.com/s/deUmAsk82iIhcdlHkkbSJg
+https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html
+https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
+https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/

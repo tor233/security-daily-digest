@@ -293,5 +293,6 @@
  "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code ｜ Laravel Livewire 修复严重漏洞：未授权攻击者可借此执行 PHP 代码",
  "Hackers exploit critical RCE flaw in ByteDance AI agent": "Hackers exploit critical RCE flaw in ByteDance AI agent ｜ 黑客利用字节跳动 AI 智能体中的严重 RCE 漏洞",
  "PaperCut patches seven flaws exploited in zero-day attacks": "PaperCut patches seven flaws exploited in zero-day attacks ｜ PaperCut 修复七个已在零日攻击中被利用的漏洞",
- "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough ｜ QEMU 虚拟机逃逸漏洞迫使 VPS 断电重启，托管服务商警告仅靠重启并不足够"
+ "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough ｜ QEMU 虚拟机逃逸漏洞迫使 VPS 断电重启，托管服务商警告仅靠重启并不足够",
+ "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials ｜ Apache 软件基金会因公开的 Syncope 演示环境遭入侵，备份与凭据泄露"
 }

@@ -1901,3 +1901,10 @@ https://mp.weixin.qq.com/s/QxqX2xcJzCRf2DuQxnnlYg
 https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
 https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
 https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
+https://mp.weixin.qq.com/s/TaYJQ-OeRH3bk25cD7EKSg
+https://mp.weixin.qq.com/s/CvIrBfoHP4CXlMgP8qB-gw
+https://mp.weixin.qq.com/s/Hp_d87PtNA7ZcLuwBJqS2g
+https://mp.weixin.qq.com/s/sss8LHFvO19BtTt_KVF9WQ
+https://mp.weixin.qq.com/s/LAFh9u03JehkeAvwA0yFDw
+https://mp.weixin.qq.com/s/5RiKuZzookNfK7jCmR075g
+https://mp.weixin.qq.com/s/oxnMbNnJ4hjieKzplV2dPg

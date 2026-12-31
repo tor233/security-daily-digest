@@ -2014,3 +2014,10 @@ https://mp.weixin.qq.com/s/vq00tzmRpTzFWv_3R7XFLQ
 https://mp.weixin.qq.com/s/Oel6z4YCJVk39Qui05n4VQ
 https://mp.weixin.qq.com/s/Pg3WmJcdBqIqoqlL4GY5bw
 https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+https://mp.weixin.qq.com/s/KoGImnwhh3mFuEbLdjlicw
+https://mp.weixin.qq.com/s/hIlSHfj3FXiX0aPkLQeP2w
+https://mp.weixin.qq.com/s/z1tHZCOKu-nfLEHXGDQmNw
+https://mp.weixin.qq.com/s/UD5kLlXK2HEi4z0Hd9kKEg
+https://mp.weixin.qq.com/s/Dm0SNThHGSN3gf8aiffysA
+https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
+https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/

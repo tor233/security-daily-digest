@@ -301,5 +301,6 @@
  "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities ｜ CISA 敦促立即修复七个已被利用的漏洞",
  "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds ｜ 黑客利用 Citrix NetScaler 严重漏洞，8 秒内获取 94 个未授权会话",
  "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls ｜ Ubiquiti 修复 UniFi 路由器、网关与防火墙中的严重认证绕过漏洞",
- "Chicane: Open-source deception proxy for AI attackers": "Chicane: Open-source deception proxy for AI attackers ｜ Chicane：针对 AI 攻击者的开源欺骗代理"
+ "Chicane: Open-source deception proxy for AI attackers": "Chicane: Open-source deception proxy for AI attackers ｜ Chicane：针对 AI 攻击者的开源欺骗代理",
+ "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut ｜ CISA 标记 Trellix HX、VMware vCenter 与 PaperCut 中 8 个正被在野积极利用的漏洞"
 }

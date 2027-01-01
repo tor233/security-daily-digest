@@ -2023,3 +2023,5 @@ https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-sta
 https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
 https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
 https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
+https://mp.weixin.qq.com/s/PlusIf64py4RR5sCNNibEA
+https://mp.weixin.qq.com/s/oHBoQ8IdM7et_xD24qm8Qg

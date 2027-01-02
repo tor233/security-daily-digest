@@ -2048,3 +2048,5 @@ https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=1&sn=724798
 https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
 https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
 https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/
+https://mp.weixin.qq.com/s/Ll2qdhvFft2Klbf6dw2SGw
+https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html

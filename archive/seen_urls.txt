@@ -2050,3 +2050,4 @@ https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
 https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/
 https://mp.weixin.qq.com/s/Ll2qdhvFft2Klbf6dw2SGw
 https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html
+https://mp.weixin.qq.com/s/by2LYPITzKKGkGiwawPtGA
